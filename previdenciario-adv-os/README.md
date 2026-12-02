@@ -43,7 +43,7 @@ A lei seca usada pelo plugin está anexada (EC 103/2019, Leis 8.213/1991, 8.212/
 No Claude Code:
 
 ```
-/plugin install previdenciario-adv-os --marketplace sbroggioadv/previdenciario-adv-os-marketplace
+/plugin install previdenciario-adv-os --marketplace Ia-Combativa-Market-Place/previdenciario-adv-os-marketplace
 ```
 
 No Cowork, adicione o marketplace pela URL do repositório em Settings → Plugins. Depois, rode `/start-previdenciario`.

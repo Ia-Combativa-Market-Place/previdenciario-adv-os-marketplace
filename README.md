@@ -31,7 +31,7 @@ Sistema operacional do advogado previdenciarista que atua para o segurado, o dep
 3. Adicione o marketplace colando esta URL:
 
    ```
-   https://github.com/sbroggioadv/previdenciario-adv-os-marketplace
+   https://github.com/Ia-Combativa-Market-Place/previdenciario-adv-os-marketplace
    ```
 
 4. Clique em **Sincronizar**
